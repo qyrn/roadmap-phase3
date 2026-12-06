@@ -13,7 +13,7 @@
 - Root-Me : 3 challenges Web (Weak password admin/admin, HTML disabled buttons, JavaScript Authentication)
 
 ## Quiz / validation
-- Aucun test hebdo note cette semaine (le TEST HEBDO S8 prevu samedi n'apparait pas dans les notes)
+- Test hebdo : 7.5/10 en solo, 7/10 avec sa mère
 
 ## Ce qui a marche
 Domain 3 boucle cote Messer, de Secure Communication jusqu'aux Backups. Premier vrai TP forensic : recuperation des logs d'un DVWA tournant dans Docker (logs envoyes vers /dev/stdout, recuperes avec docker logs), analyse de auth.log pour distinguer Invalid user, Failed password et Accepted publickey, puis reconstruction d'une timeline en croisant Apache et SSH. Plan de l'article #2 bien avance, reformule avec ses propres mots.
